@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Estampa - Productos Estampados Personalizados</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tu CSS personalizado -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-white shadow-sm fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-light">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-danger fs-3" href="#inicio">La Estampa</a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#productos">Productos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Estampados que cuentan tu historia</h1>
+                    <p class="lead mb-4">Diseños únicos y personalizados en productos de calidad. Creá tu estilo con nosotros.</p>
+                    <a href="#productos" class="btn btn-danger btn-lg px-5">Ver Productos</a>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <!-- Puedes agregar una imagen aquí -->
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Productos Section -->
+    <section id="productos" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">Nuestros Productos</h2>
+                <p class="lead text-muted">Descubrí nuestra colección de productos estampados</p>
+            </div>
+            
+            <div class="row g-4" id="productos-grid">
+                <!-- Los productos se cargan dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3">¿Te gusta algún diseño?</h2>
+                <p class="lead text-muted">Contactanos para consultas sobre productos, diseños personalizados o pedidos</p>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4 text-center">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="text-danger mb-3">
+                                <i class="fas fa-whatsapp fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">WhatsApp</h5>
+                            <p class="card-text">+54 9 11 1234-5678</p>
+                            <a href="https://wa.me/5491112345678" class="btn btn-outline-danger">Escribinos</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="text-danger mb-3">
+                                <i class="fab fa-instagram fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Instagram</h5>
+                            <p class="card-text">@laestampa</p>
+                            <a href="https://instagram.com/laestampa" class="btn btn-outline-danger">Seguinos</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="text-danger mb-3">
+                                <i class="fas fa-envelope fa-3x"></i>
+                            </div>
+                            <h5 class="card-title">Email</h5>
+                            <p class="card-text">info@laestampa.com</p>
+                            <a href="mailto:info@laestampa.com" class="btn btn-outline-danger">Enviar Email</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 La Estampa - Todos los derechos reservados</p>
+            <small>
+                <a href="admin.html" class="text-light opacity-75 text-decoration-none">Área de administración</a>
+            </small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <!-- Tu JS -->
+    <script src="js/script.js"></script>
+
+    <!-- Modal para detalles del producto -->
+<div class="modal fade" id="productoModal" tabindex="-1" aria-labelledby="productoModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="productoModalLabel">Detalles del Producto</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <!-- Galería de imágenes -->
+                    <div class="col-md-6">
+                        <div class="producto-galeria">
+                            <img id="modal-imagen-principal" src="" class="img-fluid rounded mb-3" alt="Imagen principal" style="cursor: pointer;">
+                            
+                            <div class="galeria-miniaturas" id="galeria-miniaturas">
+                                <!-- Las miniaturas se cargan dinámicamente -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Información del producto -->
+                    <div class="col-md-6">
+                        <h4 id="modal-nombre" class="fw-bold text-danger"></h4>
+                        <p id="modal-descripcion" class="text-muted"></p>
+                        <p id="modal-descripcion-larga" class="mb-3"></p>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <span id="modal-precio" class="h3 text-dark fw-bold me-3"></span>
+                            <span id="modal-disponibilidad" class="badge bg-success">Disponible</span>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <small class="text-muted">
+                                <i class="fas fa-tag me-1"></i>
+                                Categoría: <span id="modal-categoria"></span>
+                            </small>
+                        </div>
+                        
+                        <div class="d-grid gap-2">
+                            <button class="btn btn-danger btn-lg" onclick="consultarPorWhatsApp()">
+                                <i class="fab fa-whatsapp me-2"></i>Consultar por WhatsApp
+                            </button>
+                            <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                                <i class="fas fa-arrow-left me-2"></i>Seguir viendo productos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal para imagen ampliada -->
+<div class="modal fade" id="imagenModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+            <div class="modal-header border-0">
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img id="imagen-ampliada" src="" class="img-fluid" style="max-height: 80vh;" alt="Imagen ampliada">
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+{
+    "productos": [
+        {
+            "id": 1,
+            "nombre": "Remera Básica Estampada",
+            "descripcion": "Remera de algodón premium con diseño exclusivo frontal y reverso.",
+            "descripcion_larga": "Remera 100% algodón de alta calidad. Diseño exclusivo con estampado en frente y espalda. Disponible en talles S, M, L, XL. Material respirable y suave al tacto.",
+            "precio": 2500,
+            "imagen": "images/productos/images.jpeg",
+            "imagenes_extra": [
+                "images/productos/images.jpeg",
+                "images/productos/images.jpeg",
+                "images/productos/images.jpeg"
+            ],
+            "categoria": "Remeras",
+            "disponible": true,
+            "destacado": true
+        },
+        {
+            "id": 2,
+            "nombre": "Taza Personalizada",
+            "descripcion": "Taza cerámica de alta calidad con diseño personalizado.",
+            "descripcion_larga": "Taza de cerámica de 350ml con diseño personalizado a elección. Ideal para regalos corporativos o personales. Resistente al microondas y lavavajillas.",
+            "precio": 1200,
+            "imagen": "images/productos/taza.jpeg",
+            "imagenes_extra": [
+                "images/productos/taza.jpeg"
+            ],
+            "categoria": "Tazas",
+            "disponible": true,
+            "destacado": false
+        },
+    {
+      "id": 3,
+      "nombre": "Gorra Bordada",
+      "descripcion": "Gorra ajustable con diseño bordado.",
+      "precio": 1800,
+      "imagen": "images/productos/gorra.jpeg",
+      "imagenes_extra": [
+        "images/productos/gorra.jpeg"
+      ],
+      "categoria": "Gorras",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": 4,
+      "nombre": "Buzo con Capucha",
+      "descripcion": "Buzo abrigado con estampado frontal.",
+      "precio": 4500,
+      "imagen": "images/productos/fuerzajoven.jpeg",
+      "imagenes_extra": [
+        "images/productos/fuerzajoven.jpeg"
+      ],
+      "categoria": "Buzos",
+      "disponible": true,
+      "destacado": false
+    },
+    {
+      "id": 5,
+      "nombre": "Polo Viva Batlle ",
+      "descripcion": "Polo negra en todos los tamaños",
+      "precio": 800,
+      "imagen": "images/productos/fuerzajoven.jpeg",
+      "fecha": "2025-10-14",
+    "imagenes_extra": [
+        "images/productos/fuerzajoven.jpeg"
+      ],
+      "categoria": "Polos",
+      "disponible": true,
+      "destacado": true
+    },
+    {
+      "id": 6,
+      "nombre": "Taza",
+      "descripcion": "Taza blanca con estampado que no se borra",
+      "descripcion_larga": "Taza blanca con estampado que no se borra",
+      "precio": 400,
+      "imagen": "images/productos/taza.jpeg",
+      "imagenes_extra": [
+        "images/productos/gorra.jpeg",
+        "images/productos/taza.jpeg"
+      ],
+      "categoria": "Tazas",
+      "destacado": false,
+      "disponible": true,
+      "fecha": "2025-10-15"
+    }
+  ]
+}
